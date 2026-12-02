@@ -1,22 +1,22 @@
 # Portfolio Dashboard
 
-A Streamlit app I built to look at stock performance and try out portfolio weightings. Prices come from Yahoo Finance through yfinance.
+A Streamlit app I made to compare stocks and try out portfolio weights. It gets prices from Yahoo Finance with yfinance.
 
 Live version: https://nikisha-stock-dashboard.streamlit.app
 
 ## What it does
 
-There are four tabs. The first shows one stock's price with its 50- and 200-day moving averages, a drawdown chart, and the usual numbers (total return, CAGR, volatility, Sharpe ratio, max drawdown). The second compares growth of $100 across your stocks and a benchmark, SPY by default, and works out each stock's beta. The third is a correlation heatmap of daily returns.
+The first tab shows growth of $100 for each stock next to a benchmark (SPY by default), plus a table with total return, yearly return, volatility, Sharpe ratio and beta. The second tab is a correlation heatmap of daily returns.
 
-The last tab lets you set your own weights and see how that portfolio would have done against the benchmark. The optimizer button tries 5,000 random weightings and shows the one with the highest Sharpe ratio.
+In the last tab you pick a weight for each stock and it shows how that portfolio did against the benchmark. There's also a button that tries 1,000 random sets of weights and picks the one with the best Sharpe ratio.
 
-## Running it locally
+## Running it
 
 ```
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Built with pandas, NumPy, Plotly and Streamlit.
+Uses pandas, numpy, matplotlib and Streamlit.
 
 This is a school project, not investment advice.
