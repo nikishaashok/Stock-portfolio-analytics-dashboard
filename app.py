@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import streamlit as st
 import yfinance as yf
 
-st.set_page_config(page_title="Portfolio Dashboard", layout="wide")
+st.set_page_config(page_title="Portfolio Dashboard", layout="centered")
 
 DAYS = 252  # trading days in a year
 GREEN = "#0B6E4F"
