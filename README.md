@@ -19,4 +19,4 @@ streamlit run app.py
 
 Uses pandas, numpy, matplotlib and Streamlit.
 
-This is a school project, not investment advice.
+This is not investment advice.
