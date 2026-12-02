@@ -1,5 +1,5 @@
 # My stock dashboard
-# to run it: streamlit run app.py
+# run with: streamlit run app.py
 
 import numpy as np
 import pandas as pd
